@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Temitope Oladapo 👋
 
-<!--
-**temitopeoladapo732-art/temitopeoladapo732-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Science Student | 🐍 Python Developer | 📊 Aspiring Data Scientist
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a 300 Level Computer Science student at Lagos State University (LASU), passionate about technology, programming, and data.
+
+I'm currently building my skills in Python, web development, and data science while working on practical projects.
+
+## 🛠️ Skills
+
+- Python
+- HTML & CSS
+- Git & GitHub
+- Problem Solving
+- Data Analysis
+
+## 🚀 Projects
+
+### 🧮 Calculator
+A simple calculator application built with Python.
+
+### 🎮 Tic Tac Toe
+A Python-based Tic Tac Toe game.
+
+### 🌐 Restaurant Website
+A responsive restaurant website built using HTML and CSS.
+
+## 📚 Currently Learning
+
+- Python
+- Data Science
+- SQL
+- Machine Learning
+- Git & GitHub
+
+## 🎯 Goals
+
+- Become a professional Data Scientist
+- Build real-world software projects
+- Contribute to open-source projects
+- Continuously improve my programming skills
+
+## 📫 Connect With Me
+
+Feel free to explore my repositories and follow my journey as I grow as a developer.
+
